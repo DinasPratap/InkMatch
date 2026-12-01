@@ -1,0 +1,9 @@
+torch
+timm
+opencv-python-headless
+scikit-image
+scikit-learn
+numpy
+matplotlib
+datasets
+pytest
